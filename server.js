@@ -13,7 +13,7 @@ var DATA_FILE = path.join(__dirname, 'data.json');
 
 app.use(cors());
 app.use(express.json());
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname)));
 
 // create the data file if it doesn't exist yet
 function setupDatabase() {
